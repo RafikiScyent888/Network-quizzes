@@ -215,8 +215,14 @@ the before/after preview: "I like all of the changes in all of the quizzes".
 
 Run it after any colour or layout change.
 
-## Known, not yet fixed
+## The accreditation pass (14 December 2026)
 
-- **Footer:** it reads "Network+ Practice Hub · For educational purposes
-  only · Not affiliated with CompTIA", which is shorter than the program's
-  short form. It is waiting for the owner's go-ahead to change it.
+The owner said yes to the program footer on every site (13 December 2026), which covers the footer this file had waiting. Every page
+was measured as it opens (desk and phone), after every press, with every control reached by Tab and hovered, in both themes and on a
+device set to dark, and for footers, covers, overlap, width and outside fetches. Before: 0 of 414 runs under the floor as the pages opened; after presses, one kind (the Full Custom Quiz page's warning, below); the footer was the short one.
+- **The program footer**, its own navy band with the program's full wording, from `renderFooter()` in `assets/common.js`, on the dashboard, the Full Custom Quiz page and the quiz (it said "Network+ Practice Hub · For educational purposes only · Not affiliated with CompTIA").
+- **The Full Custom Quiz page's warning** when the picked topics hold too few questions ("Only 0 questions available ...",
+  after Deselect All): `#991b1b` on its pale red was 6.80:1; same hue, deeper (`#7f1d1d`), 8.2:1.
+- Every check here names the browser where the November rebuild put it (`/opt/pw-browsers/chromium`; `CHROME` still comes first).
+- **`bash verify/all.sh`** runs the program's tools (see CySA-Sims' and Network-Sims' CLAUDE.md for how each works and was
+  calibrated) and then this bank's own checks (objectives, scorecard, retake, contrast, answers). Each own check has its plants (`--plant`, above).

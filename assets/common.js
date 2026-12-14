@@ -101,9 +101,8 @@
   }
 
   function renderFooter() {
-    return `<footer class="site-footer">
-      Network+ Practice Hub &middot; For educational purposes only &middot; Not affiliated with CompTIA
-    </footer>`;
+    // the program footer (14 December 2026), on its own navy band, the same on every Cyber Warrior site
+    return `<footer id="cwp-footer"><p>Cyber Warrior Program &mdash; built by an instructor, for students, to make certification study more interactive. For educational purposes only. Not affiliated with, endorsed by, or sponsored by CompTIA&reg;. All trademarks belong to their respective owners.</p></footer>`;
   }
 
   function renderResumeBanner(targetElId) {

@@ -17,7 +17,7 @@ import { fileURLToPath } from 'node:url';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(HERE, '..');
 const PW = process.env.PW || '/opt/node22/lib/node_modules/playwright/index.mjs';
-const CHROME = process.env.CHROME || '/opt/pw-browsers/chromium-1194/chrome-linux/chrome';
+const CHROME = process.env.CHROME || '/opt/pw-browsers/chromium';
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css' };
 const RIGHT = { 169: 'Access control list (ACL)', 173: 'Geo-Domain Name System (DNS) / latency-based routing', 175: 'Cloud provider representational state transfer' };
 

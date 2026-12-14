@@ -236,7 +236,7 @@ button:disabled { opacity: 0.5; cursor: not-allowed; }
 .objective-row.disabled { opacity: 0.45; }
 
 .pool-status { font-size: 13.5px; padding: 10px 14px; border-radius: 8px; background: #f1f5f9; margin: 10px 0; }
-.pool-status.warn { background: #fee2e2; color: #991b1b; font-weight: 600; }
+.pool-status.warn { background: #fee2e2; color: #7f1d1d; font-weight: 600; }   /* was #991b1b, 6.80:1; now 8.2:1 (14 Dec 2026) */
 
 /* ---------- Quiz runner ---------- */
 
